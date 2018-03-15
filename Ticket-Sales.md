@@ -17,7 +17,7 @@
 * Improved user experience (compared to existing portal)
 * Integrated with Event App
 #### Cons
-* Charge a 1% fee on transactions
+* Charges a 1% fee on transactions
 * Doesn't have real-time validation 
 * Doesn't create VAT invoices for consultants
 * Doesn't update IFS 

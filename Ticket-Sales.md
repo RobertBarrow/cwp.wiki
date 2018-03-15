@@ -3,14 +3,14 @@
 ## Options
 ### 1. Via portal ([[Verto]])
 #### Pros
-* Proven functionality as used for previous conventions
+* Proven functionality (as used for previous conventions)
 * Real-time data validation (via IFS API )
 * Creates VAT invoices for consultants
 * Updates IFS sales ledger, nominal ledger (inc. VAT control a/c)
 * Integrated with seating plan functionality
 #### Cons
 * Poor user experience
-* Need to remove existing restrictions (based on hierarchy) i.e. for 2018 "anyone can purchase tickets for anyone"
+* Requires changes for 2018 convention as "anyone can purchase tickets for anyone"
 * Can't handle cancellations i.e. doesn't generate IFS credit notes
 ### 2. Via app ([[CrowdComms]])
 #### Pros

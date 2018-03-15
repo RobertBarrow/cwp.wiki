@@ -1,56 +1,74 @@
 # Event App
 
-## Launch date ~ 23rd May 2018
-* How
-* Who
-* When
+### Customisable Skin 
+* Required for launch date ~ 23rd May 2018
+* How is this done?
+* Who will be doing it?
+* When will it be done?
 
-## Customisable Skin ~ TBC
-* How
-* Who
-* When
+### Agenda ~ TBC
+* Will this be used?
+* How is this done? ~ _via backend?_
+* Who will be doing it? 
+* When will it be done?
+* When will it be released (via the app)?
 
-## Agenda ~ TBC
-* How
-* Who
-* When
+### Sponsors & Exhibitors ~ TBC
+* Will this be used?
+* How is this done?
+* Who will be doing it?
+* When will it be done?
+* When will it be released (via the app)?
+* How will it be used?
+* When will it be used?
 
-## Sponsors & Exhibitors ~ TBC
-* How
-* Who
-* When
+### Document Library ~ TBC
+* Will this be used?
+* How is this done?
+* Who will be doing it?
+* When will it be done?
+* When will it be released (via the app)?
+* How will it be used?
+* When will it be used?
 
-## Document Library ~ TBC
-* How
-* Who
-* When
+### Polling and Q&A ~ TBC
+* Will this be used?
+* How is this done?
+* Who will be doing it?
+* When will it be done?
+* When will it be released (via the app)?
+* How will it be used?
+* When will it be used?
 
-## Polling and Q&A ~ TBC
-* How
-* Who
-* When
+### Attendee Networking ~ TBC
+* Will this be used?
+* Does it need any configuration?
+* How is this done?
+* Who will be doing it?
+* When will it be done?
+* When will it be available (via the app)? ~ _after registration?_
+* How will it be used?
+* When will it be used?
 
-## Attendee Networking ~ TBC
-* How
-* Who
-* When
+### Engagement Dashboard
+* Will this be used?
+* How is this used?
+* Who will be using it?
+* When will it be used?
 
-## Engagement Dashboard
-* How
-* Who
-* When
+### Interactive Maps ~ TBC
+* Will this be used?
+* How is this done?
+* Who will be doing it?
+* When will it be done?
+* When will it be available (via the app)?
+* How will it be used?
+* When will it be used?
 
-## Real-time Updates
-* How
-* Who
-* When
-
-## Interactive Maps ~ TBC
-* How
-* Who
-* When
-
-## Flexible Scheduling ~ TBC
-* How
-* Who
-* When
+### Flexible Scheduling ~ TBC
+* Will this be used?
+* How is this done?
+* Who will be doing it?
+* When can it be done?
+* When will changes be visible in the app?
+* Will attendees be notified?

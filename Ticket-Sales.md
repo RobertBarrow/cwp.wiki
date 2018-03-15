@@ -11,6 +11,7 @@
 #### Cons
 * Poor user experience
 * Requires changes for 2018 convention as "anyone can purchase tickets for anyone"
+* Would need to generate unique ticket ID codes to integrate with [[CrowdComms]] registration app
 * Can't handle cancellations i.e. doesn't generate IFS credit notes
 ### 2. Via app ([[CrowdComms]])
 #### Pros

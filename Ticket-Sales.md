@@ -18,11 +18,14 @@
 #### How it would work
 * Consultants log into the portal and purchase desired quantities of each available ticket type
 * Unique attendee codes are generated for each ticket and emailed to the consultant, along with their invoice
-* Codes are distributed to their team (inc. down line), slimmers and guests
+* Codes are distributed to their team (inc. downline), slimmers and guests
 * Codes can be exchanged (swapped) as required up until the point that they are used to register attendees
 * Each code can be used once to register an attendee in the CrowdComms app
 * Where a credit note is issued, all associated attendee codes will become invalid
 * Partial credit notes cannot be issued
+* Sales Admin would have to amend tickets via Verto back-office for any cancellations
+* PR would amend tickets via Verto back-office for any seating plan upgrades (slimmer awards nominees)
+
 ### 2. Via app ([[CrowdComms]])
 #### Pros
 * Improved user experience (compared to existing portal)
